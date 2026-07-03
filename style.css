@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    padding: 30px;
+}
+
+.container {
+    width: 550px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #667eea;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+/* Add Task Button */
+.input-section button {
+    background: #28a745;
+}
+
+.input-section button:hover {
+    background: #218838;
+    transform: translateY(-2px);
+}
+
+/* Filter Buttons */
+.filters {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.filters button {
+    background: #007bff;
+    margin: 0 5px;
+}
+
+.filters button:hover {
+    background: #0056b3;
+    transform: scale(1.05);
+}
+
+li {
+    list-style: none;
+    background: #f8f9fa;
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.3s;
+}
+
+li:hover {
+    background: #e9ecef;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Action Buttons */
+.actions button {
+    margin-left: 5px;
+}
+
+/* Complete/Pending Button */
+.actions button:nth-child(1) {
+    background: #17a2b8;
+}
+
+.actions button:nth-child(1):hover {
+    background: #138496;
+}
+
+/* Edit Button */
+.actions button:nth-child(2) {
+    background: #ffc107;
+    color: black;
+}
+
+.actions button:nth-child(2):hover {
+    background: #e0a800;
+}
+
+/* Delete Button */
+.actions button:nth-child(3) {
+    background: #dc3545;
+}
+
+.actions button:nth-child(3):hover {
+    background: #c82333;
+}
+
+/* Common Hover Effect */
+.actions button:hover {
+    transform: scale(1.05);
+}
